@@ -16,7 +16,6 @@ My work explores questions surrounding public policy, political institutions, an
 :::: {.g-col-12 .g-col-md-6}
 ::: project-card
 **POLICY RESEARCH**{.project-category}
-
 ### Irish Social Housing Policy
 
 An examination of housing affordability, institutional barriers, and social housing provision in Ireland.
@@ -28,18 +27,16 @@ Drawing on my experience working in the Irish Parliament, this research explores
 [View Irish Housing Project](projects/irish-housing.qmd)
 :::
 ::::
-
 :::: {.g-col-12 .g-col-md-6}
 ::: project-card
-**DATA VISUALIZATION**{.project-category}
-
+**QUANTITATIVE RESEARCH**{.project-category}
 ### U.S. Population Trends
 
-An exploration of county-level population and demographic changes in the United States.
+An empirical analysis of population growth and racial and ethnic diversity across 3,144 U.S. counties from 2020 to 2025.
 
-Using R and ggplot2, this project visualizes population trends and demographic characteristics to better understand changes across communities.
+The project includes descriptive statistics, regression analysis, and an interactive county data explorer, alongside a separate Maryland visualization study.
 
-**Tools:** R, ggplot2, Data Visualization
+**Methods:** Data Cleaning, Regression Analysis, Data Visualization
 
 [View Population Trends Project](projects/population-trends.qmd)
 :::
@@ -48,7 +45,6 @@ Using R and ggplot2, this project visualizes population trends and demographic c
 :::: {.g-col-12 .g-col-md-6}
 ::: project-card
 **UNDERGRADUATE RESEARCH**{.project-category}
-
 ### Undergraduate Thesis: Political and Social Thought
 
 An independent undergraduate research project completed through the Political and Social Thought program at the University of Virginia.

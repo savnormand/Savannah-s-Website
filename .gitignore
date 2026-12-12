@@ -1,0 +1,22 @@
+# RStudio temporary files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Quarto temporary files
+.quarto/
+_site/
+_freeze/
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+*.log
+
+# Duplicate website folder
+/Savannah's Website/
+/.quarto/
+**/*.quarto_ipynb

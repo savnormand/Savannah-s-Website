@@ -1,26 +1,5 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Home",
-    "section": "",
-    "text": "PUBLIC POLICY | RESEARCH | DATA ANALYSIS\n\n\nI’m a Master of Public Policy student at the University of Virginia’s Frank Batten School of Leadership and Public Policy.\nMy work focuses on evidence-based policymaking, housing policy, and quantitative research. I am passionate about using research and data to better understand complex policy challenges and develop meaningful solutions.\nExplore My Work\nAbout Me"
-  },
-  {
-    "objectID": "index.html#areas-of-focus",
-    "href": "index.html#areas-of-focus",
-    "title": "Home",
-    "section": "Areas of Focus",
-    "text": "Areas of Focus\n\n\n\nPolicy Research\nExploring housing policy, legislative reform, and the development of effective public policy.\n\n\n\n\nData Analysis\nUsing R, Stata, and causal inference methods to evaluate programs and communicate results.\n\n\n\n\nProfessional Experience\nExperience supporting legislative research and policy development in Ireland and the United States.\n\n\n\n\nSelected Projects\nA collection of policy memoranda, research, and data visualization projects."
-  },
-  {
-    "objectID": "index.html#a-little-about-me",
-    "href": "index.html#a-little-about-me",
-    "title": "Home",
-    "section": "A Little About Me",
-    "text": "A Little About Me\nI am interested in the intersection of research, public service, and policymaking.\nMy academic and professional experiences have allowed me to explore issues ranging from Irish social housing policy to congressional reform and impact evaluation.\nThrough this website, I hope to share some of the projects, research, and experiences that have shaped my work.\nLearn More About Me"
-  },
-  {
     "objectID": "resume.html",
     "href": "resume.html",
     "title": "Résumé",
@@ -56,74 +35,74 @@
     "text": "Technical Skills\nProgramming and Analysis\nR, Stata, Excel, ggplot2, tidyverse, Quarto\nQuantitative Methods\nRegression Analysis, Difference-in-Differences, Regression Discontinuity, Instrumental Variables, Event Studies\nPolicy and Research Skills\nLegislative Research, Policy Memoranda, Literature Reviews, Stakeholder Interviews, Data Visualization"
   },
   {
-    "objectID": "projects/thesis.html",
-    "href": "projects/thesis.html",
-    "title": "Undergraduate Thesis",
+    "objectID": "projects/population-trends.html",
+    "href": "projects/population-trends.html",
+    "title": "U.S. Population Trends",
     "section": "",
     "text": "← Back to Projects"
   },
   {
-    "objectID": "projects/thesis.html#thesis-overview",
-    "href": "projects/thesis.html#thesis-overview",
-    "title": "Undergraduate Thesis",
-    "section": "Thesis Overview",
-    "text": "Thesis Overview\nI completed my undergraduate thesis entitled “The Failures of Moral Philosophy: An Analysis of Ethics in Nazi Germany” as part of the Political and Social Thought program at the University of Virginia.\nThe project represents the opportunity I had to engage in independent, interdisciplinary research and explore questions related to moral philosophy."
+    "objectID": "projects/population-trends.html#a-changing-america",
+    "href": "projects/population-trends.html#a-changing-america",
+    "title": "U.S. Population Trends",
+    "section": "A Changing America",
+    "text": "A Changing America\n\nPopulation Growth and Racial and Ethnic Diversity, 2020–2025\nThis semester research project examines geographic differences in population growth across the United States and investigates whether counties experiencing population growth also become more racially and ethnically diverse. The analysis considers the implications of demographic change for public policy and the allocation of public resources.\nRead the Interactive Research Report ↗\n\n\n3,144\nCounties and county equivalents\n\n\n358,416\nOriginal county-year-age observations\n\n\n2020–2025\nSix annual observations per county"
   },
   {
-    "objectID": "projects/thesis.html#full-thesis",
-    "href": "projects/thesis.html#full-thesis",
-    "title": "Undergraduate Thesis",
-    "section": "Full Thesis",
-    "text": "Full Thesis"
+    "objectID": "projects/population-trends.html#research-questions",
+    "href": "projects/population-trends.html#research-questions",
+    "title": "U.S. Population Trends",
+    "section": "Research Questions",
+    "text": "Research Questions\n\nWhich states and counties experienced the highest and lowest rates of population growth?\nHow did racial and ethnic diversity change across counties between 2020 and 2025?\nIs population growth associated with changes in demographic diversity, and does this relationship vary across regions?"
   },
   {
-    "objectID": "projects/thesis.html#read-my-undergraduate-thesis",
-    "href": "projects/thesis.html#read-my-undergraduate-thesis",
-    "title": "Undergraduate Thesis",
-    "section": "Read My Undergraduate Thesis",
-    "text": "Read My Undergraduate Thesis\nMy undergraduate thesis was completed through the Political and Social Thought program at the University of Virginia.\nYou can read the full thesis below.\nDownload My Undergraduate Thesis (PDF)\nRead Thesis in Browser"
+    "objectID": "projects/population-trends.html#data-and-methods",
+    "href": "projects/population-trends.html#data-and-methods",
+    "title": "U.S. Population Trends",
+    "section": "Data and Methods",
+    "text": "Data and Methods\nThe analysis uses county-level Census population estimates, a racial and ethnic diversity index, descriptive statistics, and regression models with baseline controls and state fixed effects. The results describe associations rather than causal effects; population change alone does not measure migration.\nMethods and tools: Data cleaning, R, Python, statistical modeling, data visualization, and HTML reporting. The report includes an interactive county explorer, methodology, sources, and limitations."
   },
   {
-    "objectID": "projects/irish-housing.html",
-    "href": "projects/irish-housing.html",
-    "title": "Irish Social Housing Policy",
+    "objectID": "projects/population-trends.html#selected-findings",
+    "href": "projects/population-trends.html#selected-findings",
+    "title": "U.S. Population Trends",
+    "section": "Selected Findings",
+    "text": "Selected Findings\n\nThe total population in the dataset increased by approximately 3.08% from 2020 to 2025.\nApproximately 96.2% of counties experienced an increase in the diversity index.\nMost counties that lost population also became more diverse, suggesting that diversification is not limited to growing counties.\n\nThe full report contains the supporting figures, regression results, and interpretation. It opens in a browser without requiring specialized statistical software."
+  },
+  {
+    "objectID": "projects/population-trends.html#additional-research-maryland-county-population-trends",
+    "href": "projects/population-trends.html#additional-research-maryland-county-population-trends",
+    "title": "U.S. Population Trends",
+    "section": "Additional Research: Maryland County Population Trends",
+    "text": "Additional Research: Maryland County Population Trends\nThis earlier project examines population and demographic trends across counties in Maryland using R and data visualization. The analysis explores changes in county populations, population comparisons, and demographic composition.\nResearch questions: How have Maryland county populations changed between 2020 and 2025? How do population sizes and demographic composition compare across counties?\nTools: R, ggplot2, tidyverse, R Markdown, and Quarto.\nOpen Maryland HTML Report ↗\n\n\n\n\nThe Maryland report includes an accompanying reflection on the findings, design decisions, and interpretation of the graphs."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
     "section": "",
-    "text": "← Back to Projects"
+    "text": "Selected Projects\nWelcome to my portfolio of research, policy analysis, and data visualization projects.\nMy work explores questions surrounding public policy, political institutions, and social change through both quantitative and qualitative research methods.\n\n\n\n\n\nPOLICY RESEARCH{.project-category} ### Irish Social Housing Policy\nAn examination of housing affordability, institutional barriers, and social housing provision in Ireland.\nDrawing on my experience working in the Irish Parliament, this research explores the structural challenges affecting housing accessibility and considers alternative approaches to social housing provision.\nResearch Areas: Housing Policy, Public Administration, Comparative Policy\nView Irish Housing Project\n\n\n\n\nQUANTITATIVE RESEARCH{.project-category} ### U.S. Population Trends\nAn empirical analysis of population growth and racial and ethnic diversity across 3,144 U.S. counties from 2020 to 2025.\nThe project includes descriptive statistics, regression analysis, and an interactive county data explorer, alongside a separate Maryland visualization study.\nMethods: Data Cleaning, Regression Analysis, Data Visualization\nView Population Trends Project\n\n\n\n\nUNDERGRADUATE RESEARCH{.project-category} ### Undergraduate Thesis: Political and Social Thought\nAn independent undergraduate research project completed through the Political and Social Thought program at the University of Virginia.\nThis project reflects my interest in political theory, social questions, and interdisciplinary scholarship.\nResearch Areas: Political Theory, Social Thought, Interdisciplinary Research\nView Undergraduate Thesis"
   },
   {
-    "objectID": "projects/irish-housing.html#project-overview",
-    "href": "projects/irish-housing.html#project-overview",
-    "title": "Irish Social Housing Policy",
-    "section": "Project Overview",
-    "text": "Project Overview\nThis research examines the challenges affecting social housing provision in Ireland, with particular attention to housing affordability, institutional constraints, and alternative models of housing development.\nThe project builds upon my legislative internship with TD Mark Wall in the Irish Parliament during summer 2026."
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "PUBLIC POLICY | RESEARCH | DATA ANALYSIS\n\n\nI’m a Master of Public Policy student at the University of Virginia’s Frank Batten School of Leadership and Public Policy.\nMy work focuses on evidence-based policymaking, housing policy, and quantitative research. I am passionate about using research and data to better understand complex policy challenges and develop meaningful solutions.\nExplore My Work\nAbout Me"
   },
   {
-    "objectID": "projects/irish-housing.html#policy-problem",
-    "href": "projects/irish-housing.html#policy-problem",
-    "title": "Irish Social Housing Policy",
-    "section": "Policy Problem",
-    "text": "Policy Problem\nMany low- and moderate-income households in Ireland face significant challenges accessing affordable and suitable housing.\nThe issue extends beyond housing supply, encompassing development costs, institutional limitations, and barriers to accessing social housing."
+    "objectID": "index.html#areas-of-focus",
+    "href": "index.html#areas-of-focus",
+    "title": "Home",
+    "section": "Areas of Focus",
+    "text": "Areas of Focus\n\n\n\nPolicy Research\nExploring housing policy, legislative reform, and the development of effective public policy.\n\n\n\n\nData Analysis\nUsing R, Stata, and causal inference methods to evaluate programs and communicate results.\n\n\n\n\nProfessional Experience\nExperience supporting legislative research and policy development in Ireland and the United States.\n\n\n\n\nSelected Projects\nA collection of policy memoranda, research, and data visualization projects."
   },
   {
-    "objectID": "projects/irish-housing.html#research-methods",
-    "href": "projects/irish-housing.html#research-methods",
-    "title": "Irish Social Housing Policy",
-    "section": "Research Methods",
-    "text": "Research Methods\nMy research incorporates several approaches, including:\n\nPolicy and legislative analysis\nInterviews with housing policy experts\nReview of academic literature\nComparative analysis of housing models\nExamination of institutional barriers"
-  },
-  {
-    "objectID": "projects/irish-housing.html#key-areas-of-research",
-    "href": "projects/irish-housing.html#key-areas-of-research",
-    "title": "Irish Social Housing Policy",
-    "section": "Key Areas of Research",
-    "text": "Key Areas of Research\n\nLocal Authority Capacity\nExamining the role of local authorities in the financing, development, and management of social housing.\n\n\nHousing Affordability\nInvestigating the relationship between housing costs, household incomes, and eligibility for housing supports.\n\n\nAlternative Housing Models\nExploring international approaches to affordable housing provision, including cost-rental housing and Vienna’s social housing model."
-  },
-  {
-    "objectID": "projects/irish-housing.html#research-progress",
-    "href": "projects/irish-housing.html#research-progress",
-    "title": "Irish Social Housing Policy",
-    "section": "Research Progress",
-    "text": "Research Progress\nThis project is ongoing.\nAdditional findings, analysis, and recommendations will be added as the research develops."
+    "objectID": "index.html#a-little-about-me",
+    "href": "index.html#a-little-about-me",
+    "title": "Home",
+    "section": "A Little About Me",
+    "text": "A Little About Me\nI am interested in the intersection of research, public service, and policymaking.\nMy academic and professional experiences have allowed me to explore issues ranging from Irish social housing policy to congressional reform and impact evaluation.\nThrough this website, I hope to share some of the projects, research, and experiences that have shaped my work.\nLearn More About Me"
   },
   {
     "objectID": "about.html",
@@ -168,52 +147,73 @@
     "text": "Beyond the Classroom\nI value opportunities to explore new perspectives, learn from different communities, and engage in public service.\nMy experiences working and studying in different environments have shaped how I approach policy challenges."
   },
   {
-    "objectID": "projects/population-trends.html",
-    "href": "projects/population-trends.html",
-    "title": "U.S. Population Trends",
+    "objectID": "projects/irish-housing.html",
+    "href": "projects/irish-housing.html",
+    "title": "Irish Social Housing Policy",
     "section": "",
     "text": "← Back to Projects"
   },
   {
-    "objectID": "projects/population-trends.html#project-overview",
-    "href": "projects/population-trends.html#project-overview",
-    "title": "U.S. Population Trends",
+    "objectID": "projects/irish-housing.html#project-overview",
+    "href": "projects/irish-housing.html#project-overview",
+    "title": "Irish Social Housing Policy",
     "section": "Project Overview",
-    "text": "Project Overview\nThis project examines population and demographic trends across counties in Maryland using R and data visualization.\nThe analysis explores changes in county populations, population comparisons, and demographic composition."
+    "text": "Project Overview\nThis research examines the challenges affecting social housing provision in Ireland, with particular attention to housing affordability, institutional constraints, and alternative models of housing development.\nThe project builds upon my legislative internship with TD Mark Wall in the Irish Parliament during summer 2026."
   },
   {
-    "objectID": "projects/population-trends.html#research-questions",
-    "href": "projects/population-trends.html#research-questions",
-    "title": "U.S. Population Trends",
-    "section": "Research Questions",
-    "text": "Research Questions\n\nHow have Maryland county populations changed between 2020 and 2025?\nHow do population sizes compare across Maryland counties?\nHow does demographic composition differ across counties?"
+    "objectID": "projects/irish-housing.html#policy-problem",
+    "href": "projects/irish-housing.html#policy-problem",
+    "title": "Irish Social Housing Policy",
+    "section": "Policy Problem",
+    "text": "Policy Problem\nMany low- and moderate-income households in Ireland face significant challenges accessing affordable and suitable housing.\nThe issue extends beyond housing supply, encompassing development costs, institutional limitations, and barriers to accessing social housing."
   },
   {
-    "objectID": "projects/population-trends.html#data-and-methods",
-    "href": "projects/population-trends.html#data-and-methods",
-    "title": "U.S. Population Trends",
-    "section": "Data and Methods",
-    "text": "Data and Methods\nThis project uses county-level population and demographic data analyzed and visualized using R.\nTools Used:\n\nR\nggplot2\ntidyverse\nR Markdown\nQuarto"
+    "objectID": "projects/irish-housing.html#research-methods",
+    "href": "projects/irish-housing.html#research-methods",
+    "title": "Irish Social Housing Policy",
+    "section": "Research Methods",
+    "text": "Research Methods\nMy research incorporates several approaches, including:\n\nPolicy and legislative analysis\nInterviews with housing policy experts\nReview of academic literature\nComparative analysis of housing models\nExamination of institutional barriers"
   },
   {
-    "objectID": "projects/population-trends.html#interactive-data-visualizations",
-    "href": "projects/population-trends.html#interactive-data-visualizations",
-    "title": "U.S. Population Trends",
-    "section": "Interactive Data Visualizations",
-    "text": "Interactive Data Visualizations\nThe report below contains my Maryland county population visualizations and accompanying reflection.\nOpen Full HTML Report"
+    "objectID": "projects/irish-housing.html#key-areas-of-research",
+    "href": "projects/irish-housing.html#key-areas-of-research",
+    "title": "Irish Social Housing Policy",
+    "section": "Key Areas of Research",
+    "text": "Key Areas of Research\n\nLocal Authority Capacity\nExamining the role of local authorities in the financing, development, and management of social housing.\n\n\nHousing Affordability\nInvestigating the relationship between housing costs, household incomes, and eligibility for housing supports.\n\n\nAlternative Housing Models\nExploring international approaches to affordable housing provision, including cost-rental housing and Vienna’s social housing model."
   },
   {
-    "objectID": "projects/population-trends.html#project-reflection",
-    "href": "projects/population-trends.html#project-reflection",
-    "title": "U.S. Population Trends",
-    "section": "Project Reflection",
-    "text": "Project Reflection\nMy full data visualization report includes an accompanying reflection on the findings, design decisions, and interpretation of the graphs."
+    "objectID": "projects/irish-housing.html#research-progress",
+    "href": "projects/irish-housing.html#research-progress",
+    "title": "Irish Social Housing Policy",
+    "section": "Research Progress",
+    "text": "Research Progress\nThis project is ongoing.\nAdditional findings, analysis, and recommendations will be added as the research develops."
   },
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
+    "objectID": "projects/thesis.html",
+    "href": "projects/thesis.html",
+    "title": "Undergraduate Thesis",
     "section": "",
-    "text": "Selected Projects\nWelcome to my portfolio of research, policy analysis, and data visualization projects.\nMy work explores questions surrounding public policy, political institutions, and social change through both quantitative and qualitative research methods.\n\n\n\n\n\nPOLICY RESEARCH{.project-category}\n\nIrish Social Housing Policy\nAn examination of housing affordability, institutional barriers, and social housing provision in Ireland.\nDrawing on my experience working in the Irish Parliament, this research explores the structural challenges affecting housing accessibility and considers alternative approaches to social housing provision.\nResearch Areas: Housing Policy, Public Administration, Comparative Policy\nView Irish Housing Project\n\n\n\n\n\nDATA VISUALIZATION{.project-category}\n\nU.S. Population Trends\nAn exploration of county-level population and demographic changes in the United States.\nUsing R and ggplot2, this project visualizes population trends and demographic characteristics to better understand changes across communities.\nTools: R, ggplot2, Data Visualization\nView Population Trends Project\n\n\n\n\n\nUNDERGRADUATE RESEARCH{.project-category}\n\nUndergraduate Thesis: Political and Social Thought\nAn independent undergraduate research project completed through the Political and Social Thought program at the University of Virginia.\nThis project reflects my interest in political theory, social questions, and interdisciplinary scholarship.\nResearch Areas: Political Theory, Social Thought, Interdisciplinary Research\nView Undergraduate Thesis"
+    "text": "← Back to Projects"
+  },
+  {
+    "objectID": "projects/thesis.html#thesis-overview",
+    "href": "projects/thesis.html#thesis-overview",
+    "title": "Undergraduate Thesis",
+    "section": "Thesis Overview",
+    "text": "Thesis Overview\nI completed my undergraduate thesis entitled “The Failures of Moral Philosophy: An Analysis of Ethics in Nazi Germany” as part of the Political and Social Thought program at the University of Virginia.\nThe project represents the opportunity I had to engage in independent, interdisciplinary research and explore questions related to moral philosophy."
+  },
+  {
+    "objectID": "projects/thesis.html#full-thesis",
+    "href": "projects/thesis.html#full-thesis",
+    "title": "Undergraduate Thesis",
+    "section": "Full Thesis",
+    "text": "Full Thesis"
+  },
+  {
+    "objectID": "projects/thesis.html#read-my-undergraduate-thesis",
+    "href": "projects/thesis.html#read-my-undergraduate-thesis",
+    "title": "Undergraduate Thesis",
+    "section": "Read My Undergraduate Thesis",
+    "text": "Read My Undergraduate Thesis\nMy undergraduate thesis was completed through the Political and Social Thought program at the University of Virginia.\nYou can read the full thesis below.\nDownload My Undergraduate Thesis (PDF)\nRead Thesis in Browser"
   }
 ]

@@ -1,8 +1,17 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - index.qmd
+    - about.qmd
+    - projects.qmd
+    - projects/irish-housing.qmd
+    - projects/population-trends.qmd
+    - projects/thesis.qmd
+    - resume.qmd
   resources:
     - projects/maryland-population-report.html
+    - projects/A_Changing_America.html
 
 website:
   title: "Savannah Normand"
@@ -22,7 +31,6 @@ website:
 
   page-footer:
     center: "© 2026 Savannah Normand"
-
 format:
   html:
     theme: cosmo

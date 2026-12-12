@@ -1,53 +1,71 @@
-
 ---
 title: "U.S. Population Trends"
-subtitle: "Maryland County Population and Demographic Analysis"
+subtitle: "County-Level Population and Demographic Research"
 ---
 
 [← Back to Projects](../projects.qmd)
 
-## Project Overview
+::: project-card
+**FEATURED RESEARCH | DECEMBER 2026**{.project-category}
 
-This project examines population and
-demographic trends across counties in
-Maryland using R and data visualization.
+## A Changing America
 
-The analysis explores changes in county
-populations, population comparisons,
-and demographic composition.
+### Population Growth and Racial and Ethnic Diversity, 2020–2025
+
+This semester research project examines geographic differences in population growth across the United States and investigates whether counties experiencing population growth also become more racially and ethnically diverse. The analysis considers the implications of demographic change for public policy and the allocation of public resources.
+
+[Read the Interactive Research Report ↗](A_Changing_America.html){.btn .btn-primary target="_blank" rel="noopener"}
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-4}
+**3,144**
+
+Counties and county equivalents
+:::
+::: {.g-col-12 .g-col-md-4}
+**358,416**
+
+Original county-year-age observations
+:::
+::: {.g-col-12 .g-col-md-4}
+**2020–2025**
+
+Six annual observations per county
+:::
+:::
+:::
 
 ## Research Questions
 
-- How have Maryland county populations
-  changed between 2020 and 2025?
-
-- How do population sizes compare
-  across Maryland counties?
-
-- How does demographic composition
-  differ across counties?
+- Which states and counties experienced the highest and lowest rates of population growth?
+- How did racial and ethnic diversity change across counties between 2020 and 2025?
+- Is population growth associated with changes in demographic diversity, and does this relationship vary across regions?
 
 ## Data and Methods
 
-This project uses county-level population
-and demographic data analyzed and
-visualized using R.
+The analysis uses county-level Census population estimates, a racial and ethnic diversity index, descriptive statistics, and regression models with baseline controls and state fixed effects. The results describe associations rather than causal effects; population change alone does not measure migration.
 
-**Tools Used:**
+**Methods and tools:** Data cleaning, R, Python, statistical modeling, data visualization, and HTML reporting. The report includes an interactive county explorer, methodology, sources, and limitations.
 
-- R
-- ggplot2
-- tidyverse
-- R Markdown
-- Quarto
+## Selected Findings
 
-## Interactive Data Visualizations
+- The total population in the dataset increased by approximately 3.08% from 2020 to 2025.
+- Approximately 96.2% of counties experienced an increase in the diversity index.
+- Most counties that lost population also became more diverse, suggesting that diversification is not limited to growing counties.
 
-The report below contains my Maryland
-county population visualizations
-and accompanying reflection.
+The full report contains the supporting figures, regression results, and interpretation. It opens in a browser without requiring specialized statistical software.
 
-[Open Full HTML Report](maryland-population-report.html){.btn .btn-primary target="_blank"}
+---
+
+## Additional Research: Maryland County Population Trends
+
+This earlier project examines population and demographic trends across counties in Maryland using R and data visualization. The analysis explores changes in county populations, population comparisons, and demographic composition.
+
+**Research questions:** How have Maryland county populations changed between 2020 and 2025? How do population sizes and demographic composition compare across counties?
+
+**Tools:** R, ggplot2, tidyverse, R Markdown, and Quarto.
+
+[Open Maryland HTML Report ↗](maryland-population-report.html){.btn .btn-outline-primary target="_blank" rel="noopener"}
 
 ::: {#population-report}
 <iframe
@@ -55,13 +73,9 @@ and accompanying reflection.
   width="100%"
   height="800"
   title="Maryland County Population Trends Report"
+  loading="lazy"
   style="border: 1px solid #E1E5EA; border-radius: 8px;">
 </iframe>
 :::
 
-## Project Reflection
-
-My full data visualization report
-includes an accompanying reflection
-on the findings, design decisions,
-and interpretation of the graphs.
+The Maryland report includes an accompanying reflection on the findings, design decisions, and interpretation of the graphs.
